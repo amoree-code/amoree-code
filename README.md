@@ -55,7 +55,7 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 <br/>
 
 - Built the **Ministry of Higher Education** dashboard over 1.5M+ records and 50+ user roles
-- Developed reusable interface components for internal dashboard systems, including **EPMS**
+- Developed reusable interface components for internal dashboard systems
 - Integrated back-end services through a typed OpenAPI client and managed complex application state with the back-end team
 
 </details>
@@ -77,6 +77,26 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 > Production systems built for clients and employers. Most source code is private; scope and scale reflect delivered work.
 
 ### Project groups
+
+<details>
+<summary>🌊 <b>Ocean</b> — open-source workspace for AI coding agents · <a href="https://amoree-code.github.io/ocean/">site</a> · <a href="https://github.com/amoree-code/ocean">code</a></summary>
+<br/>
+
+**Workspace and CLI**
+- Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
+- Plain files on your own machine: no account, no server
+- Published on npm as [`@amoree-code/ocean`](https://www.npmjs.com/package/@amoree-code/ocean)
+
+**Ocean Companion**
+- Menu-bar desktop app with the Ocean Home dashboard
+
+**MCP servers**
+- [Ocean-UIUX-MCP](https://github.com/amoree-code/Ocean-UIUX-MCP): 109 RTL-ready UI components
+- [Ocean-BROWSER-MCP](https://github.com/amoree-code/Ocean-BROWSER-MCP): browser control for AI clients
+
+<b>Stack:</b> TypeScript · Node.js · SQLite · MCP
+
+</details>
 
 <details>
 <summary>💬 <b>Technical Support System</b> — Real-time Customer Communication Platform</summary>
@@ -115,26 +135,6 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 
 </details>
 
-<details>
-<summary>🌊 <b>Ocean</b> — open-source workspace for AI coding agents · <a href="https://amoree-code.github.io/ocean/">site</a> · <a href="https://github.com/amoree-code/ocean">code</a></summary>
-<br/>
-
-**Workspace and CLI**
-- Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
-- Plain files on your own machine: no account, no server
-- Published on npm as [`@amoree-code/ocean`](https://www.npmjs.com/package/@amoree-code/ocean)
-
-**Ocean Companion**
-- Menu-bar desktop app with the Ocean Home dashboard
-
-**MCP servers**
-- [Ocean-UIUX-MCP](https://github.com/amoree-code/Ocean-UIUX-MCP): 109 RTL-ready UI components
-- [Ocean-BROWSER-MCP](https://github.com/amoree-code/Ocean-BROWSER-MCP): browser control for AI clients
-
-<b>Stack:</b> TypeScript · Node.js · SQLite · MCP
-
-</details>
-
 ### Dashboards
 
 <details>
@@ -143,8 +143,10 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 
 - Control panel over **1.5M+** student and project records
 - Role-based access for **50+** user roles
-- A clear review workflow, from project creation to decision
+- A clear review workflow, from project creation to decision, with feasibility studies and work plans
 - Messaging between students and authorities, thousands of messages a day
+
+<b>Stack:</b> React · TypeScript · OpenAPI · i18next
 
 </details>
 
@@ -179,17 +181,6 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 - Arabic-first interface, right to left throughout
 
 <b>Stack:</b> Vue 3 · Element Plus · Bootstrap
-
-</details>
-
-<details>
-<summary>📊 <b>EPMS Dashboard</b> — project management for a startup incubator</summary>
-<br/>
-
-- Project submission and review, feasibility studies and work plans
-- API calls typed from the OpenAPI specification, localized with i18next
-
-<b>Stack:</b> React · Vite · TypeScript
 
 </details>
 
