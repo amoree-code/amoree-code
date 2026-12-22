@@ -23,6 +23,8 @@
 
 ## About me
 
+<p dir="rtl" lang="ar"><b>أمير عبدالكريم جبار لامي</b>، مطور ويب متكامل متخصص في الواجهات الأمامية، بغداد، العراق.</p>
+
 I'm **Ameer Abdulkareem Jabbar Lami**, a front-end-focused full stack developer based in **Baghdad, Iraq**, with **2 years** of experience building production web applications for government, enterprise and SaaS products.
 
 My work sits where data scale meets usability: dashboards serving **1.5M+ records** and **500K+ users**, a real-time support platform integrated into **10+ production platforms**, and interfaces that work natively in **Arabic, English, Sorani and Kurmanji**.
@@ -32,7 +34,7 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 - 🌍 **RTL-first by default** — i18n is planned from the first commit, not retrofitted
 - 🌱 **Currently deepening:** back-end engineering with NestJS — data modeling, auth, and module boundaries
 - 🤖 **Building [Ocean](https://github.com/amoree-code/ocean)** — a local-first control layer for AI coding agents
-- 🗣️ Arabic (native) · English (working proficiency)
+- 🗣️ Arabic (native) · English (intermediate, B1)
 
 ---
 
@@ -42,10 +44,9 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 <summary><b>Front-end Developer</b> · StarSphere · Sep 2025 – Present</summary>
 <br/>
 
-- Build and maintain responsive web applications used across desktop and mobile
-- Built the **Technical Support System** end to end — agent dashboard and embeddable web SDK
-- Deliver admin dashboards and landing pages for client products, including **Riyada** and **Karwatt**
-- Implement pixel-accurate, reusable UI components in close collaboration with designers
+- Build and maintain responsive dashboards and landing pages for client platforms, including **RCCM**, **Riyada** and the **Karwatt** landing page
+- Build the agent dashboard (live chat, tickets, 4 languages) and the Web SDK of the **Technical Support System**, a real-time customer communication platform
+- Work with designers on pixel-perfect UI, cross-browser and mobile-first
 
 </details>
 
@@ -53,10 +54,9 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 <summary><b>Front-end Developer</b> · LightRing Technology · Jul 2025 – Aug 2025</summary>
 <br/>
 
-- Built the **Ministry of Higher Education** entrepreneurship dashboard
-- Developed reusable interface components for internal dashboard systems
-- Integrated back-end services and managed complex application state
-- Worked with the back-end team to keep data flow predictable and reliable
+- Built the **Ministry of Higher Education** dashboard over 1.5M+ records and 50+ user roles
+- Developed reusable interface components for internal dashboard systems, including **EPMS**
+- Integrated back-end services through a typed OpenAPI client and managed complex application state with the back-end team
 
 </details>
 
@@ -64,10 +64,9 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 <summary><b>Front-end Developer</b> · The Golden Castle · Feb 2025 – Jul 2025</summary>
 <br/>
 
-- Built the **Baghdad Chamber of Commerce** document archive and the **Electronic Voting Dashboard**
-- Developed interactive user interfaces with clear, practical user flows
-- Built responsive, mobile-first layouts across all device sizes
-- Improved site performance and SEO through front-end optimization and best practices
+- Built the **Baghdad Chamber of Commerce** document archive: 85,000+ records, 8 permission tiers
+- Developed interactive, mobile-first interfaces across all device sizes with React, Mantine and Hero UI
+- Improved website performance and SEO through optimization and best practices
 
 </details>
 
@@ -75,88 +74,132 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 
 ## Featured work
 
-> Production systems built for clients and employers. Source code is private; scope and scale reflect delivered work.
+> Production systems built for clients and employers. Most source code is private; scope and scale reflect delivered work.
+
+### Project groups
 
 <details>
-<summary>💬 <b>Technical Support System</b> — real-time customer communication platform</summary>
+<summary>💬 <b>Technical Support System</b> — Real-time Customer Communication Platform</summary>
 <br/>
 
-**Agent dashboard**
-- Embedded live-chat and ticketing SaaS integrated into **10+ production platforms**
-- WebSocket-powered real-time chat between users and live agents
-- Full ticketing system handling hundreds of support tickets a day
-- Localized in Arabic, English, Sorani and Kurmanji
+**Agent Dashboard**
+- Live chat between customers and agents over WebSocket, with recovery after a lost connection
+- Ticketing for hundreds of support tickets a day, integrated into **10+ production platforms**
+- Arabic, English, Sorani and Kurmanji, in both reading directions
 
 **Web SDK**
-- Embeddable, framework-agnostic chat widget written in TypeScript
-- UI isolated in a Shadow DOM so host-page styles never leak in or out
-- Ships as an npm package and a versioned CDN script — launcher, full-screen mobile and inline modes
-- Bot self-service, ticketing and live chat over the platform's WebSocket events, with RTL support
+- Embeddable TypeScript chat widget, isolated in Shadow DOM so styles never leak in or out
+- Self-service answers, ticket creation, live chat and file sharing
+- Designed for npm and CDN delivery
 
-<b>Stack:</b> React 19 · Vite · TanStack Router &amp; Query · Tailwind CSS · shadcn/ui · WebSocket
+**Landing Page**
+- Product site in Next.js with pricing and a book-a-demo flow, in Arabic and English
+
+<b>Stack:</b> React · TypeScript · TanStack Router &amp; Query · Preact · Next.js · Tailwind CSS · shadcn/ui · WebSocket
 
 </details>
+
+<details>
+<summary>🚀 <b>Riyada</b> — Entrepreneurship Directorate · <a href="https://riyada.iq/en">live</a></summary>
+<br/>
+
+**Admin Dashboard**
+- Manages data for **500,000+** users, with dynamic roles across **15+** permission levels
+- Students, trainers, centers, groups, news and notifications in one panel
+- Filters, charts and Excel export for daily reporting
+
+**Landing Page**
+- Public site in Next.js, in Arabic and English: news, articles, gallery and partner pages
+
+<b>Stack:</b> React · Vite · React Query · Next.js
+
+</details>
+
+<details>
+<summary>🌊 <b>Ocean</b> — open-source workspace for AI coding agents · <a href="https://amoree-code.github.io/ocean/">site</a> · <a href="https://github.com/amoree-code/ocean">code</a></summary>
+<br/>
+
+**Workspace and CLI**
+- Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
+- Plain files on your own machine: no account, no server
+- Published on npm as [`@amoree-code/ocean`](https://www.npmjs.com/package/@amoree-code/ocean)
+
+**Ocean Companion**
+- Menu-bar desktop app with the Ocean Home dashboard
+
+**MCP servers**
+- [Ocean-UIUX-MCP](https://github.com/amoree-code/Ocean-UIUX-MCP): 109 RTL-ready UI components
+- [Ocean-BROWSER-MCP](https://github.com/amoree-code/Ocean-BROWSER-MCP): browser control for AI clients
+
+<b>Stack:</b> TypeScript · Node.js · SQLite · MCP
+
+</details>
+
+### Dashboards
 
 <details>
 <summary>🏛️ <b>Dashboard Entrepreneurship</b> — Ministry of Higher Education · <a href="https://e.mohesr.gov.iq/ar">live</a></summary>
 <br/>
 
-- Control panel managing **1.5M+** student and project records
-- Role-based access control across **50+** distinct user roles
-- Streamlined project creation and review workflow
-- Messaging between students and authorities — thousands of messages a day
+- Control panel over **1.5M+** student and project records
+- Role-based access for **50+** user roles
+- A clear review workflow, from project creation to decision
+- Messaging between students and authorities, thousands of messages a day
 
 </details>
 
 <details>
-<summary>🚀 <b>Dashboard Riyada</b> — Entrepreneurship Directorate · <a href="https://riyada.iq/en">live</a></summary>
+<summary>📂 <b>Dashboard Archive Documents</b> — Baghdad Chamber of Commerce</summary>
 <br/>
 
-- Admin panel managing data for **500,000+** users
-- Dynamic roles and permissions with fine-grained access across **15+** levels
-- Optimized data handling for faster queries at scale
-- Public landing page in Next.js with Arabic and English localization
+- **85,000+** importer and exporter records with fast search
+- Separate panels for managers and employees
+- Access to documents controlled by **8** permission tiers
+- The landing page of the platform
+
+<b>Stack:</b> React · Vite · Mantine · Hero UI
 
 </details>
 
 <details>
-<summary>📂 <b>Archive Documents</b> — Baghdad Chamber of Commerce</summary>
-<br/>
-
-- Document archive of **85,000+** importer and exporter records with fast search
-- Dual-panel system with separate manager and employee interfaces to speed up data entry
-- Role-based document access across **8** permission tiers
-- Responsive interface supporting thousands of concurrent users
-
-<b>Stack:</b> React · Vite · Mantine · HeroUI
-
-</details>
-
-<details>
-<summary>🏥 <b>Hospital System</b> — QR-based room &amp; inventory management</summary>
+<summary>🏥 <b>Hospital System</b> — QR-based room &amp; inventory tracking</summary>
 <br/>
 
 - QR-based room scanning and inventory tracking across **200+** rooms
-- Real-time display of rooms, equipment and item availability
-- Role-based access for medical staff across **15+** departments
+- Real-time availability of rooms, equipment and items
+- Role-based access for staff across **15+** departments
 
 </details>
 
 <details>
-<summary>🗳️ <b>Electronic Voting Dashboard</b> — election results &amp; reporting</summary>
+<summary>📜 <b>Tajer Baghdad</b> — Certificate of Origin portal for traders</summary>
 <br/>
 
-- Built for tens of thousands of voters
-- Real-time results tracking with **3** admin levels
-- **15+** customizable reports
+- Traders request a certificate online, follow their transactions and export it as PDF
+- Arabic-first interface, right to left throughout
+
+<b>Stack:</b> Vue 3 · Element Plus · Bootstrap
 
 </details>
 
 <details>
-<summary>⚡ <b>Karwatt Taxi Landing Page</b> — fully electric taxi platform · <a href="https://karwatt.taxi/">live</a></summary>
+<summary>📊 <b>EPMS Dashboard</b> — project management for a startup incubator</summary>
 <br/>
 
-- Responsive landing page serving **50K+** monthly visitors
+- Project submission and review, feasibility studies and work plans
+- API calls typed from the OpenAPI specification, localized with i18next
+
+<b>Stack:</b> React · Vite · TypeScript
+
+</details>
+
+### Landing pages
+
+<details>
+<summary>⚡ <b>Karwatt Taxi</b> — landing page for a fully electric taxi platform · <a href="https://karwatt.taxi/">live</a></summary>
+<br/>
+
+- Responsive landing page in Next.js, from phone to desktop
 - Deployed with Docker and nginx
 
 </details>
@@ -164,16 +207,6 @@ My work sits where data scale meets usability: dashboards serving **1.5M+ record
 ---
 
 ## Open-source projects
-
-<details>
-<summary>🌊 <a href="https://github.com/amoree-code/ocean"><b>Ocean</b></a> — local-first control layer for AI coding agents</summary>
-<br/>
-
-Shared setup, client adapters, safe scoped execution, governance and evidence for Claude, Codex, Gemini and more.
-Companion MCP servers: <a href="https://github.com/amoree-code/Ocean-UIUX-MCP">Ocean-UIUX-MCP</a> (RTL-ready shadcn/ui registry) and <a href="https://github.com/amoree-code/Ocean-BROWSER-MCP">Ocean-BROWSER-MCP</a> (real-Chrome automation).<br/>
-<b>Stack:</b> TypeScript · Node.js · MCP
-
-</details>
 
 <details>
 <summary>🧱 <a href="https://github.com/amoree-code/SOLID"><b>SOLID</b></a> — independent production templates</summary>
@@ -208,15 +241,6 @@ Attendance, salaries and vacations.<br/>
 
 <a href="https://github.com/amoree-code/Dynamic-Resume-Front">Next.js front end</a> and <a href="https://github.com/amoree-code/Dynamic-Resume-API">NestJS API</a>.<br/>
 <b>Stack:</b> Next.js · NestJS · Prisma
-
-</details>
-
-<details>
-<summary>🏥 <a href="https://github.com/amoree-code/Hospital-System-Kafaat"><b>Hospital System — Al Kafaat</b></a> — QR inventory tracking</summary>
-<br/>
-
-QR-based hospital inventory tracking. <a href="https://hospital-system-kafaat.vercel.app">Live demo</a><br/>
-<b>Stack:</b> React · Vite · React Query · JWT
 
 </details>
 
