@@ -1,179 +1,176 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Ameer Abdulkareem Jabbar Lami, Front-end-focused Full Stack Developer in Baghdad, Iraq. Web platforms engineered for government, enterprise and SaaS products." />
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F172A,100:2563EB&text=Ameer%20Abdulkareem%20Jabbar%20Lami&fontSize=36&fontColor=FFFFFF&fontAlignY=50&desc=Front-end-Focused%20Full%20Stack%20Developer&descAlignY=72&descSize=16" width="100%" alt="Ameer Abdulkareem Jabbar Lami — Front-end-Focused Full Stack Developer" />
-
-<a href="https://github.com/amoree-code">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Government+%26+enterprise+dashboards+at+scale;RTL-first+i18n+%E2%80%94+Arabic%2C+English%2C+Kurdish;Real-time+WebSocket+products;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+NestJS" alt="Government & enterprise dashboards at scale · RTL-first i18n · Real-time WebSocket products" />
-</a>
-
-<p>
-  <a href="https://cv-ameer.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ameer-abdulkareem"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ameer.abdulkareem.lami@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/1AVBHYs8E43Jv3vrNLiU7tm_bJugXFW36/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-PDF-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-  <a href="https://wa.me/9647777665783"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://t.me/dd1f0_"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<p align="center">
+  <a href="https://cv-ameer.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1AVBHYs8E43Jv3vrNLiU7tm_bJugXFW36/view?usp=drive_link"><img src="assets/btn-resume.svg" height="42" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/ameer-abdulkareem"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>
+  <a href="mailto:ameer.abdulkareem.lami@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email" /></a>
+  <a href="https://wa.me/9647777665783"><img src="assets/btn-whatsapp.svg" height="42" alt="WhatsApp" /></a>
+  <a href="https://t.me/dd1f0_"><img src="assets/btn-telegram.svg" height="42" alt="Telegram" /></a>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=amoree-code&style=flat-square&color=2563EB&label=Profile+views" alt="Profile views" />
-
-</div>
-
----
 
 ## About me
 
-I'm **Ameer Abdulkareem Jabbar Lami**, a front-end-focused full stack developer based in **Baghdad, Iraq**, with **2 years** of experience building production web applications for government, enterprise and SaaS products.
-
-My work sits where data scale meets usability: dashboards serving **1.5M+ records** and **500K+ users**, a real-time support platform integrated into **10+ production platforms**, and interfaces that work natively in **Arabic, English, Sorani and Kurmanji**.
+Front-end-focused Full Stack Developer building production web applications for government, enterprise, and SaaS products. Experienced in turning complex systems into clear, fast interfaces that feel natural in every reading direction. Involved from first design to live product, with care for the small details that make software feel simple.
 
 - 🏢 **Front-end Developer at StarSphere** — admin dashboards and landing pages for the company's client portfolio
-- 🧩 **Focus areas:** large-dataset table UIs, role-based access control, real-time WebSocket features, multi-tenant data isolation
-- 🌍 **RTL-first by default** — i18n is planned from the first commit, not retrofitted
-- 🌱 **Currently deepening:** back-end engineering with NestJS — data modeling, auth, and module boundaries
 - 🤖 **Building [Ocean](https://github.com/amoree-code/ocean)** — a local-first control layer for AI coding agents
-- 🗣️ Arabic (native) · English (working proficiency)
+- 🗣️ Arabic (native) · English (intermediate, B1)
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
 ## Experience
 
 <details open>
 <summary><b>Front-end Developer</b> · StarSphere · Sep 2025 – Present</summary>
-<br/>
 
-- Build and maintain responsive web applications used across desktop and mobile
-- Built the **Technical Support System** end to end — agent dashboard and embeddable web SDK
-- Deliver admin dashboards and landing pages for client products, including **Riyada** and **Karwatt**
-- Implement pixel-accurate, reusable UI components in close collaboration with designers
+- Build and maintain responsive dashboards and landing pages for client platforms, including **RCCM**, **Riyada** and the **Karwatt** landing page
+- Build the agent dashboard (live chat, tickets, 4 languages) and the Web SDK of the **Technical Support System**, a real-time customer communication platform
+- Work with designers on pixel-perfect UI, cross-browser and mobile-first
 
 </details>
 
 <details>
 <summary><b>Front-end Developer</b> · LightRing Technology · Jul 2025 – Aug 2025</summary>
-<br/>
 
-- Built the **Ministry of Higher Education** entrepreneurship dashboard
+- Built the **Ministry of Higher Education** dashboard over 1.5M+ records and 50+ user roles
 - Developed reusable interface components for internal dashboard systems
-- Integrated back-end services and managed complex application state
-- Worked with the back-end team to keep data flow predictable and reliable
+- Integrated back-end services through a typed OpenAPI client and managed complex application state with the back-end team
 
 </details>
 
 <details>
 <summary><b>Front-end Developer</b> · The Golden Castle · Feb 2025 – Jul 2025</summary>
-<br/>
 
-- Built the **Baghdad Chamber of Commerce** document archive and the **Electronic Voting Dashboard**
-- Developed interactive user interfaces with clear, practical user flows
-- Built responsive, mobile-first layouts across all device sizes
-- Improved site performance and SEO through front-end optimization and best practices
+- Built the **Baghdad Chamber of Commerce** document archive: 85,000+ records, 8 permission tiers
+- Developed interactive, mobile-first interfaces across all device sizes with React, Mantine and Hero UI
+- Improved website performance and SEO through optimization and best practices
 
 </details>
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
 ## Featured work
 
-> Production systems built for clients and employers. Source code is private; scope and scale reflect delivered work.
+> Production systems built for clients and employers. Most source code is private; scope and scale reflect delivered work.
+
+### Project groups
 
 <details>
-<summary>💬 <b>Technical Support System</b> — real-time customer communication platform</summary>
-<br/>
+<summary>🌊 <b>Ocean</b> — open-source workspace for AI coding agents · <a href="https://amoree-code.github.io/ocean/">site</a> · <a href="https://github.com/amoree-code/ocean">code</a></summary>
 
-**Agent dashboard**
-- Embedded live-chat and ticketing SaaS integrated into **10+ production platforms**
-- WebSocket-powered real-time chat between users and live agents
-- Full ticketing system handling hundreds of support tickets a day
-- Localized in Arabic, English, Sorani and Kurmanji
+**Workspace and CLI**
+- Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
+- Plain files on your own machine: no account, no server
+- Published on npm as [`@amoree-code/ocean`](https://www.npmjs.com/package/@amoree-code/ocean)
 
-**Web SDK**
-- Embeddable, framework-agnostic chat widget written in TypeScript
-- UI isolated in a Shadow DOM so host-page styles never leak in or out
-- Ships as an npm package and a versioned CDN script — launcher, full-screen mobile and inline modes
-- Bot self-service, ticketing and live chat over the platform's WebSocket events, with RTL support
+**Ocean Companion**
+- Menu-bar desktop app with the Ocean Home dashboard
 
-<b>Stack:</b> React 19 · Vite · TanStack Router &amp; Query · Tailwind CSS · shadcn/ui · WebSocket
+**MCP servers**
+- [Ocean-UIUX-MCP](https://github.com/amoree-code/Ocean-UIUX-MCP): 109 RTL-ready UI components
+- [Ocean-BROWSER-MCP](https://github.com/amoree-code/Ocean-BROWSER-MCP): browser control for AI clients
+
+<b>Stack:</b> TypeScript · Node.js · SQLite · MCP
 
 </details>
+
+<details>
+<summary>💬 <b>Technical Support System</b> — Real-time Customer Communication Platform</summary>
+
+**Agent Dashboard**
+- Live chat between customers and agents over WebSocket, with recovery after a lost connection
+- Ticketing for hundreds of support tickets a day, integrated into **10+ production platforms**
+- Arabic, English, Sorani and Kurmanji, in both reading directions
+
+**Web SDK**
+- Embeddable TypeScript chat widget, isolated in Shadow DOM so styles never leak in or out
+- Self-service answers, ticket creation, live chat and file sharing
+- Designed for npm and CDN delivery
+
+**Landing Page**
+- Product site in Next.js with pricing and a book-a-demo flow, in Arabic and English
+
+<b>Stack:</b> React · TypeScript · TanStack Router &amp; Query · Preact · Next.js · Tailwind CSS · shadcn/ui · WebSocket
+
+</details>
+
+<details>
+<summary>🚀 <b>Riyada</b> — Entrepreneurship Directorate · <a href="https://riyada.iq/en">live</a></summary>
+
+**Admin Dashboard**
+- Manages data for **500,000+** users, with dynamic roles across **15+** permission levels
+- Students, trainers, centers, groups, news and notifications in one panel
+- Filters, charts and Excel export for daily reporting
+
+**Landing Page**
+- Public site in Next.js, in Arabic and English: news, articles, gallery and partner pages
+
+<b>Stack:</b> React · Vite · React Query · Next.js
+
+</details>
+
+### Dashboards
 
 <details>
 <summary>🏛️ <b>Dashboard Entrepreneurship</b> — Ministry of Higher Education · <a href="https://e.mohesr.gov.iq/ar">live</a></summary>
-<br/>
 
-- Control panel managing **1.5M+** student and project records
-- Role-based access control across **50+** distinct user roles
-- Streamlined project creation and review workflow
-- Messaging between students and authorities — thousands of messages a day
+- Control panel over **1.5M+** student and project records
+- Role-based access for **50+** user roles
+- A clear review workflow, from project creation to decision, with feasibility studies and work plans
+- Messaging between students and authorities, thousands of messages a day
 
-</details>
-
-<details>
-<summary>🚀 <b>Dashboard Riyada</b> — Entrepreneurship Directorate · <a href="https://riyada.iq/en">live</a></summary>
-<br/>
-
-- Admin panel managing data for **500,000+** users
-- Dynamic roles and permissions with fine-grained access across **15+** levels
-- Optimized data handling for faster queries at scale
-- Public landing page in Next.js with Arabic and English localization
+<b>Stack:</b> React · TypeScript · OpenAPI · i18next
 
 </details>
 
 <details>
-<summary>📂 <b>Archive Documents</b> — Baghdad Chamber of Commerce</summary>
-<br/>
+<summary>📂 <b>Dashboard Archive Documents</b> — Baghdad Chamber of Commerce</summary>
 
-- Document archive of **85,000+** importer and exporter records with fast search
-- Dual-panel system with separate manager and employee interfaces to speed up data entry
-- Role-based document access across **8** permission tiers
-- Responsive interface supporting thousands of concurrent users
+- **85,000+** importer and exporter records with fast search
+- Separate panels for managers and employees
+- Access to documents controlled by **8** permission tiers
+- The landing page of the platform
 
-<b>Stack:</b> React · Vite · Mantine · HeroUI
+<b>Stack:</b> React · Vite · Mantine · Hero UI
 
 </details>
 
 <details>
-<summary>🏥 <b>Hospital System</b> — QR-based room &amp; inventory management</summary>
-<br/>
+<summary>🏥 <b>Hospital System</b> — QR-based room &amp; inventory tracking</summary>
 
 - QR-based room scanning and inventory tracking across **200+** rooms
-- Real-time display of rooms, equipment and item availability
-- Role-based access for medical staff across **15+** departments
+- Real-time availability of rooms, equipment and items
+- Role-based access for staff across **15+** departments
 
 </details>
 
 <details>
-<summary>🗳️ <b>Electronic Voting Dashboard</b> — election results &amp; reporting</summary>
-<br/>
+<summary>📜 <b>Tajer Baghdad</b> — Certificate of Origin portal for traders</summary>
 
-- Built for tens of thousands of voters
-- Real-time results tracking with **3** admin levels
-- **15+** customizable reports
+- Traders request a certificate online, follow their transactions and export it as PDF
+- Arabic-first interface, right to left throughout
+
+<b>Stack:</b> Vue 3 · Element Plus · Bootstrap
 
 </details>
 
-<details>
-<summary>⚡ <b>Karwatt Taxi Landing Page</b> — fully electric taxi platform · <a href="https://karwatt.taxi/">live</a></summary>
-<br/>
+### Landing pages
 
-- Responsive landing page serving **50K+** monthly visitors
+<details>
+<summary>⚡ <b>Karwatt Taxi</b> — landing page for a fully electric taxi platform · <a href="https://karwatt.taxi/">live</a></summary>
+
+- Responsive landing page in Next.js, from phone to desktop
 - Deployed with Docker and nginx
 
 </details>
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
 ## Open-source projects
-
-<details>
-<summary>🌊 <a href="https://github.com/amoree-code/ocean"><b>Ocean</b></a> — local-first control layer for AI coding agents</summary>
-<br/>
-
-Shared setup, client adapters, safe scoped execution, governance and evidence for Claude, Codex, Gemini and more.
-Companion MCP servers: <a href="https://github.com/amoree-code/Ocean-UIUX-MCP">Ocean-UIUX-MCP</a> (RTL-ready shadcn/ui registry) and <a href="https://github.com/amoree-code/Ocean-BROWSER-MCP">Ocean-BROWSER-MCP</a> (real-Chrome automation).<br/>
-<b>Stack:</b> TypeScript · Node.js · MCP
-
-</details>
 
 <details>
 <summary>🧱 <a href="https://github.com/amoree-code/SOLID"><b>SOLID</b></a> — independent production templates</summary>
@@ -208,15 +205,6 @@ Attendance, salaries and vacations.<br/>
 
 <a href="https://github.com/amoree-code/Dynamic-Resume-Front">Next.js front end</a> and <a href="https://github.com/amoree-code/Dynamic-Resume-API">NestJS API</a>.<br/>
 <b>Stack:</b> Next.js · NestJS · Prisma
-
-</details>
-
-<details>
-<summary>🏥 <a href="https://github.com/amoree-code/Hospital-System-Kafaat"><b>Hospital System — Al Kafaat</b></a> — QR inventory tracking</summary>
-<br/>
-
-QR-based hospital inventory tracking. <a href="https://hospital-system-kafaat.vercel.app">Live demo</a><br/>
-<b>Stack:</b> React · Vite · React Query · JWT
 
 </details>
 
@@ -256,106 +244,53 @@ Web UI for Microsoft MarkItDown, deployed on Hugging Face Spaces.<br/>
 
 </details>
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
 ## Tech stack
 
 **Front end**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,redux,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Redux, Tailwind CSS, Vite" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,redux,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Redux, Tailwind CSS, Vite" />
 
-<p>
-  <img src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white" alt="Mantine" />
-  <img src="https://img.shields.io/badge/HeroUI-000000?style=flat-square&logo=heroui&logoColor=white" alt="HeroUI" />
-  <img src="https://img.shields.io/badge/i18next-26A69A?style=flat-square&logo=i18next&logoColor=white" alt="i18next" />
-  <img src="https://img.shields.io/badge/Mapbox%20GL-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox GL" />
-</p>
+TanStack · shadcn/ui · Framer Motion · GSAP · Mantine · Hero UI · i18next · Mapbox GL
 
-**Back end &amp; data**
+**Back end and data**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,postgres,mysql,mongodb,python&theme=dark" alt="Node.js, NestJS, Express, Prisma, PostgreSQL, MySQL, MongoDB, Python" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,postgres,mysql,mongodb,python&theme=dark" alt="Node.js, NestJS, Express, Prisma, PostgreSQL, MySQL, MongoDB, Python" />
 
-<p>
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-</p>
+Sequelize · WebSocket · REST APIs · Zod
 
-**Tools &amp; delivery**
+**Tools and delivery**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,nginx,postman,vercel,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, nginx, Postman, Vercel, VS Code" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,nginx,postman,vercel,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, nginx, Postman, Vercel, VS Code" />
 
-<p>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
-  <img src="https://img.shields.io/badge/Apidog-F44A6D?style=flat-square&logoColor=white" alt="Apidog" />
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-</p>
+Swagger · Apidog · pnpm · Claude Code
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
 ## GitHub activity
 
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amoree-code&theme=github_dark" />
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amoree-code&theme=github" alt="Profile details" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=amoree-code&disable_animations=true&hide_border=true&border_radius=16&background=06165C&ring=F8BD2C&fire=F8BD2C&currStreakNum=F8F5EC&sideNums=F8F5EC&currStreakLabel=F8BD2C&sideLabels=47CFCA&dates=C1D2EF&stroke=102C84" />
+    <img src="https://streak-stats.demolab.com?user=amoree-code&disable_animations=true&hide_border=true&border_radius=16&background=DFECFE&ring=1D52DE&fire=B77600&currStreakNum=091B64&sideNums=091B64&currStreakLabel=1D52DE&sideLabels=0A7E83&dates=2E4678&stroke=9AB3D8" alt="GitHub streak" />
   </picture>
-</div>
+</p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amoree-code&theme=github_dark" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amoree-code&theme=github" alt="Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amoree-code&theme=github_dark&utcOffset=3" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amoree-code&theme=github&utcOffset=3" alt="Productive time" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amoree-code&theme=github_dark" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amoree-code&theme=github" alt="Repos per language" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amoree-code&theme=github_dark" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amoree-code&theme=github" alt="Most commit language" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=amoree-code&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-    <img src="https://streak-stats.demolab.com?user=amoree-code&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
-  </picture>
-</div>
-
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amoree-code/amoree-code/output/github-contribution-grid-snake-dark.svg" />
     <img width="100%" src="https://raw.githubusercontent.com/amoree-code/amoree-code/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
   </picture>
-</div>
+</p>
 
----
+<img src="assets/tiles.svg" width="100%" alt="" />
 
-<div align="center">
+<p align="center">
+  <b>Open to front-end and full stack roles.</b><br/>
+  Write to me at <a href="mailto:ameer.abdulkareem.lami@gmail.com">ameer.abdulkareem.lami@gmail.com</a> or on <a href="https://www.linkedin.com/in/ameer-abdulkareem">LinkedIn</a>.
+</p>
 
-**Open to front-end and full stack roles** — reach me at [ameer.abdulkareem.lami@gmail.com](mailto:ameer.abdulkareem.lami@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ameer-abdulkareem).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,100:0F172A" width="100%" alt="" />
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amoree-code&style=flat-square&color=1D43C9&label=Profile+views" alt="Profile views" />
+</p>
